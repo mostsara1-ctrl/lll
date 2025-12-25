@@ -1,0 +1,89 @@
+:root {
+    --primary: #6c5ce7;
+    --success: #26de81;
+    --error: #eb4d4b;
+    --bg: #f1f2f6;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.header-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+.image-container {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 15px;
+    border-radius: 20px;
+    background: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-container img {
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.speak-btn {
+    background: #00cec9;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.speak-btn:hover { background: #00b894; transform: scale(1.05); }
+
+.slots-area {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    direction: rtl;
+}
+
+.slot {
+    width: 60px;
+    height: 60px;
+    border: 3px solid #dfe6e9;
+    border-radius: 12px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.slot.correct { border-color: var(--success); background: #e3faf3; }
+.slot.wrong { border-color: var(--error); background: #fff5f5; }
+
+.check-btn { background: var(--primary); color: white; border: none; padding: 12px 30px; border-radius: 10px; cursor: pointer; }
+.next-btn { background: #a29bfe; color: white; border: none; padding: 12px 30px; border-radius: 10px; cursor: pointer; }
+.retry-btn { background: #fdcb6e; color: black; border: none; padding: 12px 30px; border-radius: 10px; cursor: pointer; display: none; }
+
+#feedback { margin-bottom: 15px; font-weight: bold; font-size: 20px; }
